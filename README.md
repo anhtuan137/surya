@@ -1,3 +1,14 @@
+# Tuấn (tôi chạy = mt ảo)
+python -m venv ~/surya_env
+pip install surya-ocr
+
+pip install pillow opencv-python #thấy cần thì cài
+
+surya_ocr ./ocr_input
+
+python draw_overlay.py #chạy file này để vẽ box + ghi text lên ảnh
+
+python video_ocr.py #video -> máy tôi phế éo chạy dc
 # Surya
 
 Surya is a document OCR toolkit that does:
